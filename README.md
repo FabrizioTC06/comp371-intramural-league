@@ -97,5 +97,5 @@ src/test/java/comp371/intramural/   JUnit tests
 
 ## Links
 
-- **Git repository:** https://github.com/REPLACE-WITH-YOUR-USERNAME/comp371-intramural-league
-- **Technical demonstration video:** REPLACE-WITH-YOUR-VIDEO-LINK
+- **Git repository:** https://github.com/FabrizioTC06/comp371-intramural-league.git
+- **Technical demonstration video:** https://youtu.be/GHENUKApcPQ
